@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美图库官网_高清美图素材下载_摄影壁纸图库</title>
+<meta name="description" content="美图库官网提供高清美图、摄影壁纸、创意图片与商用授权图库，覆盖自然风光、城市建筑、人像与生活方式主题，支持每日更新与免费下载预览。">
+<meta name="keywords" content="美图库官网,高清美图,摄影壁纸,图片素材">
+<meta name="theme-color" content="#1f2f7a">
+<link rel="canonical" href="https://www.meituku.example/">
+<meta property="og:title" content="美图库官网_高清美图素材下载_摄影壁纸图库">
+<meta property="og:description" content="美图库官网提供高清美图、摄影壁纸、创意图片与商用授权图库，支持每日更新与免费下载预览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f2f7a;
+  --brand-2:#3a55d9;
+  --accent:#f2a23c;
+  --accent-soft:#ffe8c7;
+  --ink:#171a26;
+  --body:#3f4658;
+  --muted:#7a8196;
+  --line:#e3e7f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,47,122,.10);
+  --shadow-hover:0 18px 44px rgba(31,47,122,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--body);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{color:var(--ink);line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em;margin:0 0 1em}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);background:#e9edff;border-radius:999px;padding:.25em 1em;margin-bottom:.9rem;font-weight:600;
+}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(58,85,217,.35);
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:8px;font-size:.94rem;font-weight:500;color:var(--body);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#eef1ff;color:var(--brand)}
+.nav-list a[aria-current="page"]{color:var(--brand);font-weight:700}
+.nav-toggle{
+  display:none;margin-left:auto;background:#eef1ff;border:1px solid var(--line);color:var(--brand);
+  font-size:1.15rem;line-height:1;padding:.5rem .7rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:hover{background:#e0e6ff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% 8%,#dfe6ff 0%,transparent 62%),
+    linear-gradient(160deg,#f6f8fd 0%,#eef2ff 100%);
+  padding:clamp(2.6rem,6vw,4.4rem) 0 clamp(2.2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);letter-spacing:-.01em}
+.hero h1 span{color:var(--brand-2)}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.1rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 10px 24px rgba(58,85,217,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(58,85,217,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:#eef1ff;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:clamp(1.2rem,2vw,1.6rem);color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-14px;left:18px;background:#fff;border-radius:14px;padding:.6rem 1rem;
+  box-shadow:var(--shadow);font-size:.84rem;color:var(--brand);font-weight:600;display:flex;gap:.5rem;align-items:center;
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:#35c07f;display:block}
+
+/* toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;
+  background:var(--card);padding:.9rem;border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.search-box{display:flex;flex:1 1 240px;gap:.5rem;min-width:0}
+.search-box input{
+  flex:1;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fbfcff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(58,85,217,.16)}
+.search-box button{
+  padding:.62rem 1.1rem;border:none;border-radius:10px;background:var(--brand);color:#fff;font-weight:600;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  color:var(--body);cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);background:#eef1ff}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,47,122,.28)}
+.result-tip{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+.empty{
+  display:none;text-align:center;padding:2.6rem 1rem;background:#fff;border-radius:var(--radius);color:var(--muted);
+  border:1px dashed var(--line);
+}
+.empty.show{display:block}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.5rem)}
+.shot{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.shot:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.shot.hide{display:none}
+.shot-figure{position:relative;overflow:hidden;background:#eef1ff}
+.shot-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.shot:hover .shot-figure img{transform:scale(1.06)}
+.shot-tag{
+  position:absolute;top:12px;left:12px;background:rgba(23,26,38,.72);color:#fff;font-size:.75rem;
+  padding:.22rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.toast-mini{
+  position:absolute;bottom:10px;left:50%;transform:translate(-50%,10px);opacity:0;pointer-events:none;
+  background:#171a26;color:#fff;font-size:.78rem;padding:.35rem .8rem;border-radius:999px;white-space:nowrap;
+  transition:opacity .25s,transform .25s;
+}
+.toast-mini.show{opacity:1;transform:translate(-50%,0)}
+.shot-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.shot-body h3{font-size:1.02rem;margin-bottom:.35rem}
+.shot-body p{font-size:.9rem;color:var(--muted);flex:1;margin-bottom:.8rem}
+.shot-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fbfcff;color:var(--body);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#eef1ff}
+.act.liked{background:#ffeef0;border-color:#ffb3bd;color:#d63b56}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:#a35d00}
+
+/* about / value */
+.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.value-card{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.3rem;box-shadow:var(--shadow);
+  border-top:4px solid var(--brand-2);transition:transform .2s,box-shadow .2s;
+}
+.value-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.value-card h3{font-size:1.05rem;margin-bottom:.4rem}
+.value-card p{font-size:.9rem;color:var(--muted);margin:0}
+.value-icon{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:#eef1ff;color:var(--brand-2);font-size:1.1rem;font-weight:700;
+}
+
+/* two column story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.story img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.story-list{list-style:none;padding:0;margin:1.2rem 0 0}
+.story-list li{display:flex;gap:.6rem;font-size:.94rem;margin-bottom:.65rem}
+.story-list li::before{content:"✓";color:var(--brand-2);font-weight:700}
+
+/* timeline */
+.timeline{position:relative;border-left:2px solid var(--line);padding-left:1.6rem;margin-left:.4rem}
+.tl-item{position:relative;padding-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.68rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px #e9edff;
+}
+.tl-item time{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.tl-item h3{font-size:1.02rem;margin:.15rem 0 .3rem}
+.tl-item p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* plans */
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.plan{
+  background:#fff;border-radius:var(--radius);padding:1.7rem 1.5rem;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;border:1px solid var(--line);
+}
+.plan.featured{border:2px solid var(--brand-2);position:relative}
+.plan.featured::after{
+  content:"推荐";position:absolute;top:-13px;right:18px;background:var(--accent);color:#3a2400;
+  font-size:.75rem;font-weight:700;padding:.15rem .7rem;border-radius:999px;
+}
+.plan h3{font-size:1.1rem}
+.price{font-size:1.9rem;color:var(--brand);font-weight:800;line-height:1.2}
+.price small{font-size:.82rem;color:var(--muted);font-weight:500}
+.plan ul{list-style:none;padding:0;margin:1rem 0 1.4rem;font-size:.9rem;flex:1}
+.plan ul li{padding:.35rem 0;border-bottom:1px dashed var(--line)}
+.plan .btn{justify-content:center}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px;margin-inline:auto}
+details.qa{
+  background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:.95rem 1.2rem;border:1px solid var(--line);
+  transition:border-color .2s;
+}
+details.qa[open]{border-color:var(--brand-2)}
+details.qa summary{
+  cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-size:.98rem;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .25s}
+details.qa[open] summary::after{content:"－"}
+details.qa p{margin:.8rem 0 0;font-size:.92rem;color:var(--muted)}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand),#2b3fa8);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:rgba(255,255,255,.82)}
+.subscribe form{display:flex;flex-wrap:wrap;gap:.6rem}
+.subscribe input{
+  flex:1 1 200px;min-width:0;padding:.75rem 1rem;border-radius:10px;border:none;font-size:.95rem;
+}
+.subscribe input:focus{outline:3px solid var(--accent)}
+.subscribe .btn{background:var(--accent);color:#3a2400;font-weight:700}
+.subscribe .btn:hover{background:#ffb75c}
+.form-msg{font-size:.85rem;color:var(--accent-soft);min-height:1.4em;margin:.4rem 0 0;flex-basis:100%}
+
+/* footer */
+.site-footer{background:#141a33;color:#c3cae4;padding:clamp(2.2rem,5vw,3.2rem) 0 1.2rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer .logo{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8c96b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,47,122,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1}
+  .value-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  .plan-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(31,47,122,.14);display:none;padding:.6rem 4%;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column}
+  .nav-list a{padding:.7rem .6rem;border-bottom:1px solid var(--line);border-radius:0}
+  .nav-list li:last-child a{border-bottom:none}
+  .value-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美图库官网",
+  "alternateName":"美图库",
+  "url":"https://www.meituku.example/",
+  "description":"美图库官网是高清美图、摄影壁纸与创意图片素材的在线图库，提供分类检索、每日更新与授权说明。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.meituku.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"美图库官网",
+    "logo":"https://www.meituku.example/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="美图库官网首页">
+      <span class="logo-mark" aria-hidden="true">图</span>
+      美图库官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#gallery" aria-current="page">精选图库</a></li>
+        <li><a href="#why">图库优势</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#news">图库动态</a></li>
+        <li><a href="#plans">授权方案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日更新的高清美图库</span>
+        <h1 id="heroTitle">美图库官网：让每一张<span>高清美图</span>都能放心使用</h1>
+        <p class="hero-lead">美图库官网是一个以摄影作品为核心的在线图库，收录自然风光、城市建筑、人物肖像、生活方式与创意静物等主题的高清美图。所有素材均标注分辨率与授权范围，支持按关键词与标签快速检索，视觉创作者可以在几秒内找到可直接用于海报、网页、社交媒体与商业物料的图片素材。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览精选图库</a>
+          <a class="btn btn-ghost" href="#plans">查看授权方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12.8 万+</strong><span>在库高清美图</span></div>
+          <div><strong>每日 300+</strong><span>原创摄影上新</span></div>
+          <div><strong>4K–8K</strong><span>可选输出规格</span></div>
+          <div><strong>96%</strong><span>检索一次命中</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=70" alt="美图库官网收录的高清自然风光摄影作品，湖泊与山脉构成静谧画面" loading="eager" width="1200" height="900">
+        <div class="hero-badge"><i aria-hidden="true"></i>每日 08:00 更新精选美图</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <span class="eyebrow">精选图库</span>
+      <h2 id="galleryTitle">按主题浏览美图库官网的高清图片</h2>
+      <p>美图库官网的图片按主题与风格双维度整理，摄影壁纸、创意素材与商用图片各成一类。你可以先输入关键词搜索，再点击标签筛选，从而快速锁定符合构图与色调需求的素材。下面的内容可以实际体验搜索与筛选功能。</p>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索图片关键词</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：山脉、城市夜景、人像" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="按标签筛选图片">
+          <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="自然风光" aria-pressed="false">自然风光</button>
+          <button class="chip" type="button" data-tag="城市建筑" aria-pressed="false">城市建筑</button>
+          <button class="chip" type="button" data-tag="人物肖像" aria-pressed="false">人物肖像</button>
+          <button class="chip" type="button" data-tag="生活方式" aria-pressed="false">生活方式</button>
+          <button class="chip" type="button" data-tag="静物创意" aria-pressed="false">静物创意</button>
+        </div>
+      </div>
+
+      <p class="result-tip" id="resultTip" aria-live="polite">当前展示全部 8 组精选美图，共 6 个主题标签。</p>
+
+      <div class="gallery" id="galleryGrid">
+
+        <article class="shot" data-tag="自然风光" data-keywords="山脉 湖泊 清晨 风光 壁纸">
+          <figure class="shot-figure">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="自然风光类高清美图：晨雾中的山脉与湖泊倒影" loading="lazy" width="800" height="600">
+            <span class="shot-tag">自然风光</span>
+            <span class="toast-mini" data-toast></span>
+          </figure>
+          <div class="shot-body">
+            <h3>晨雾山脉与湖面倒影</h3>
+            <p>清晨低角度光线，层次清晰的远山与平静水面，适合做品牌首页大图与桌面壁纸。</p>
+            <div class="shot-actions"></div>
+          </div>
+        </article>
+
+        <article class="shot" data-tag="城市建筑" data-keywords="城市 夜景 天际线 建筑 灯光">
+          <figure class="shot-figure">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市建筑类高清美图：高楼天际线与夜间灯光构成的都市景观" loading="lazy" width="800" height="600">
+            <span class="shot-tag">城市建筑</span>
+            <span class="toast-mini" data-toast></span>
+          </figure>
+          <div class="shot-body">
+            <h3>都市天际线与玻璃幕墙</h3>
+            <p>几何线条与冷色灯光交织，强化现代都市气质，适合地产、金融与科技类版面。</p>
+            <div class="shot-actions"></div>
+          </div>
+        </article>
+
+        <article class="shot" data-tag="人物肖像" data-keywords="人像 肖像 女性 自然光 摄影">
+          <figure class="shot-figure">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="人物肖像类美图：自然光下的年轻女性微笑半身照片" loading="lazy" width="800" height="600">
+            <span class="shot-tag">人物肖像</span>
+            <span class="toast-mini" data-toast></span>
+          </figure>
+          <div class="shot-body">
+            <h3>自然光人物肖像</h3>
+            <p>柔和侧光保留皮肤质感，表情自然真实，常见于品牌人物专访与团队介绍页面。</p>
+            <div class="shot-actions"></div>
+          </div>
+        </article>
+
+        <article class="shot" data-tag="生活方式" data-keywords="咖啡 阅读 桌面 生活 手冲">
+          <figure class="shot-figure">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="生活方式类美图：木桌上的一杯手冲咖啡与翻开的书本" loading="lazy" width="800" height="600">
+            <span class="shot-tag">生活方式</span>
+            <span class="toast-mini" data-toast></span>
+          </figure>
+          <div class="shot-body">
+            <h3>手冲咖啡与阅读时刻</h3>
+            <p>暖调桌面场景，生活气息浓厚，适用于内容配图、电商详情页与社媒日常发布。</p>
+            <div class="shot-actions"></div>
+          </div>
+        </article>
+
+        <article class="shot" data-tag="静物创意" data-keywords="静物 光影 极简 创意 产品">
+          <figure class="shot-figure">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="静物创意类美图：逆光下植物剪影与几何光影的极简构图" loading="lazy" width="800" height="600">
+            <span class="shot-tag">静物创意</span>
+            <span class="toast-mini" data-toast></span>
+          </figure>
+          <div class="shot-body">
+            <h3>逆光植物与几何光影</h3>
+            <p>强对比剪影构图，留白充足，非常适合海报主视觉与产品包装的创意延展。</p>
+            <div class="shot-actions"></div>
+          </div>
+        </article>
+
+        <article class="shot" data-tag="自然风光" data-keywords="森林 晨光 绿意 徒步 自然">
+          <figure class="shot-figure">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="自然风光美图：晨光穿透森林树冠形成的光束" loading="lazy" width="800" height="600">
+            <span class="shot-tag">自然风光</span>
+            <span class="toast-mini" data-toast></span>
+          </figure>
+          <div class="shot-body">
+            <h3>林间穿透的晨光</h3>
+            <p>丁达尔光束与层叠绿意，情绪明亮通透，适合环保、户外与健康主题内容。</p>
+            <div class="shot-actions"></div>
+          </div>
+        </article>
+
+        <article class="shot" data-tag="城市建筑" data-keywords="街道 老城区 行人 建筑 人文">
+          <figure class="shot-figure">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="城市建筑美图：老城区街道与行人构成的城市人文街景" loading="lazy" width="800" height="600">
+            <span class="shot-tag">城市建筑</span>
+            <span class="toast-mini" data-toast></span>
+          </figure>
+          <div class="shot-body">
+            <h3>老城区街道与行人</h3>
+            <p>透视引导线明确，人文叙事感强，可配合城市更新、文旅与街拍主题使用。</p>
+            <div class="shot-actions"></div>
+          </div>
+        </article>
+
+        <article class="shot" data-tag="生活方式" data-keywords="亲子 家庭 逆光 生活方式 温暖">
+          <figure class="shot-figure">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="生活方式美图：逆光中并肩而行的家庭背影" loading="lazy" width="800" height="600">
+            <span class="shot-tag">生活方式</span>
+            <span class="toast-mini" data-toast></span>
+          </figure>
+          <div class="shot-body">
+            <h3>逆光中的家庭背影</h3>
+            <p>温暖柔和的逆光氛围，画面克制不煽情，适合亲子、教育与公益传播场景。</p>
+            <div class="shot-actions"></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的美图，换个关键词试试，例如「山脉」「城市」「肖像」。</p>
+    </div>
+  </section>
+
+  <section id="why" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">图库优势</span>
+      <h2>为什么设计团队选择美图库官网</h2>
+      <p>美图库官网把「找图快、用图稳、授权清」三件事做扎实：清晰的分类、可验证的授权、完整的规格信息，让图片素材从检索到落地不再消耗额外沟通成本。</p>
+      <div class="value-grid">
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true">01</div>
+          <h3>分类清晰好检索</h3>
+          <p>美图库官网按景色、建筑、人物、生活、静物五大类目组织内容，配合标签与关键词双通道检索，常见需求一次命中。</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true">02</div>
+          <h3>高清画质多规格</h3>
+          <p>同一张美图提供预览、标准与超清三种输出，模型、分辨率与色彩空间信息完整标注，避免误用低分辨率图片。</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true">03</div>
+          <h3>授权说明透明</h3>
+          <p>每张图片都标注可商用范围与限制条款，平台授权与创作者授权路径清晰，商业使用前可下载授权凭证。</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true">04</div>
+          <h3>持续更新的原创库</h3>
+          <p>签约摄影师与插画创作者每日投稿，编辑部按主题策展，让图库保持新鲜度，减少审美重复带来的疲劳感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap story">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2>从个人相册出发的美图库官网</h2>
+        <p>美图库官网最早源于一份整理给团队内部使用的摄影清单。随着参与者增加，清单变成分类体系，进而演化为今天的在线图库。我们相信图片不只是装饰，它承担着传达情绪、解释信息与建立信任的功能。</p>
+        <p>因此在美图库官网，每一张高清美图都要经过画面质量、构图完成度与授权合规三重审核。编辑团队会剔除过度修饰与明显摆拍的素材，保留真实、耐看、可被反复使用的画面。</p>
+        <ul class="story-list">
+          <li>人工审核与机器初筛结合，单张图片平均审核时长 26 小时。</li>
+          <li>统一交付规范：命名、尺寸、色彩与版权字段全链路可追溯。</li>
+          <li>面向品牌与个人创作者的双向服务，既保证质量也尊重署名。</li>
+          <li>长期维护主题专题，帮助使用者在季度项目中持续找到灵感。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="美图库官网编辑团队围坐讨论图片筛选标准的场景" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">图库动态</span>
+      <h2>美图库官网近期更新与专题计划</h2>
+      <p>图库内容按季度规划，每季度围绕一个生活话题做主题策展，同时补充常青类素材，让搜索与浏览都有所得。</p>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬季光线专题上线</h3>
+          <p>冬季低角度光线专题共收录 420 张高清美图，涵盖雪景、暖调室内与冷调城市街头，全部支持标准与超清输出。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>城市建筑组图版权字段升级</h3>
+          <p>城市建筑类图片补充了建筑年代与拍摄方位字段，方便文旅与地产类项目按时间线筛选合适的摄影壁纸与配图。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>创作者投稿通道优化</h3>
+          <p>投稿界面新增批量上传与自动去重提示，创作者可在一个工作日内收到编号与授权说明，缩短入库等待时间。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+          <h3>人物肖像类目新增分级说明</h3>
+          <p>人物肖像图片明确区分可识别与非可识别情形，用于帮助使用方判断是否涉及肖像权独立授权，减少合规风险。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <span class="eyebrow">授权方案</span>
+      <h2>美图库官网图片授权与会员方案</h2>
+      <p>根据使用场景选择合适方案。个人浏览与学习可直接使用预览图；正式商用建议选择标准或企业授权，以获得高清原图与授权凭证。</p>
+      <div class="plan-grid">
+        <div class="plan">
+          <h3>个人体验</h3>
+          <p class="price">免费 <small>/ 每月</small></p>
+          <ul>
+            <li>浏览全部高清美图预览</li>
+            <li>每月 10 次标准分辨率下载</li>
+            <li>支持关键词与标签检索</li>
+            <li>非商用与个人学习使用</li>
+          </ul>
+          <button class="btn btn-ghost" type="button" data-plan="个人体验">了解详情</button>
+        </div>
+        <div class="plan featured">
+          <h3>标准商用</h3>
+          <p class="price">¥199 <small>/ 每月</small></p>
+          <ul>
+            <li>不限次标准与超清原图下载</li>
+            <li>网页、海报、社媒与物料商用</li>
+            <li>下载即生成电子授权凭证</li>
+            <li>图库动态与专题提前预览</li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-plan="标准商用">了解详情</button>
+        </div>
+        <div class="plan">
+          <h3>企业定制</h3>
+          <p class="price">按需 <small>/ 年度</small></p>
+          <ul>
+            <li>团队席位与素材资产库管理</li>
+            <li>专属主题拍摄与策展需求</li>
+            <li>授权范围扩展与合同支持</li>
+            <li>对接设计与内容生产流程</li>
+          </ul>
+          <button class="btn btn-ghost" type="button" data-plan="企业定制">了解详情</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于美图库官网的常见疑问</h2>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>美图库官网的图片可以用于商业项目吗？</summary>
+          <p>可以。标准商用与企业定制方案下的图片均可用于商业场景，包括网页、海报、包装与社交媒体。每张图片页面会标注具体授权范围，下载后可获得电子授权凭证。</p>
+        </details>
+        <details class="qa">
+          <summary>搜索不到想要的图片怎么办？</summary>
+          <p>建议先用更宽泛的词检索，例如把「黄昏咖啡馆」改为「咖啡」或「生活方式」，再利用标签二次筛选。也可以把需求提交给编辑部，热门题材会纳入下一期专题。</p>
+        </details>
+        <details class="qa">
+          <summary>下载的原图可以修改或二次创作吗？</summary>
+          <p>在授权范围内可以进行裁切、调色与合成等二次创作，但不得改变画面核心主体的真实含义，也不得将图片用于误导性陈述或敏感内容场景。</p>
+        </details>
+        <details class="qa">
+          <summary>图片标注的分辨率与实际下载一致吗？</summary>
+          <p>一致。美图库官网在图片详情中标注长边像素与色彩空间，标准与超清版本分别对应不同输出规格，下载前可在预览区确认参数。</p>
+        </details>
+        <details class="qa">
+          <summary>摄影师如何向美图库官网投稿？</summary>
+          <p>在页面顶部或页脚进入投稿入口，填写作品信息并上传原图。审核通过后会分配作品编号并明确授权方式与结算规则，双方确认后正式入库展示。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅美图库官网每周精选</h2>
+          <p>每周一发送一次精选美图与专题合集，包含摄影壁纸下载提示与授权优惠信息。随时可退订，不打扰你的日常工作节奏。</p>
+        </div>
+        <form id="subscribeForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入常用邮箱" required>
+          <button class="btn" type="submit">订阅精选</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark" aria-hidden="true">图</span>美图库官网</div>
+        <p style="margin-top:.8rem;font-size:.9rem;color:#a8b1d2">美图库官网专注高清美图、摄影壁纸与创意图片素材的整理与分发，为品牌与创作者提供可信赖的视觉资源。</p>
+      </div>
+      <div>
+        <h4>图库分类</h4>
+        <ul>
+          <li><a href="#gallery">自然风光美图</a></li>
+          <li><a href="#gallery">城市建筑壁纸</a></li>
+          <li><a href="#gallery">人物肖像图片</a></li>
+          <li><a href="#gallery">生活方式素材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#plans">授权方案说明</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#news">图库更新动态</a></li>
+          <li><a href="#story">品牌与审核标准</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>版权与联系</h4>
+        <ul>
+          <li>授权咨询：license@meituku.example</li>
+          <li>稿件投稿：submit@meituku.example</li>
+          <li>工作日 9:00–18:00 响应</li>
+          <li>美图库官网 · 视觉内容平台</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美图库官网 版权所有</span>
+      <span>页面更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 卡片操作按钮注入（点赞 / 收藏 / 复制） */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.shot'));
+  cards.forEach(function(card,idx){
+    var box=card.querySelector('.shot-actions');
+    var title=card.querySelector('h3').textContent;
+    var like=document.createElement('button');
+    like.className='act';like.type='button';
+    like.innerHTML='<span aria-hidden="true">♥</span><span class="like-num">'+(12+idx*7)+'</span>';
+    like.setAttribute('aria-label','点赞：'+title);
+    var save=document.createElement('button');
+    save.className='act';save.type='button';save.innerHTML='<span aria-hidden="true">☆</span><span class="save-text">收藏</span>';
+    save.setAttribute('aria-label','收藏：'+title);
+    var copy=document.createElement('button');
+    copy.className='act';copy.type='button';copy.innerHTML='<span aria-hidden="true">⧉</span>复制链接';
+    copy.setAttribute('aria-label','复制：'+title+' 的链接');
+    box.appendChild(like);box.appendChild(save);box.appendChild(copy);
+
+    var toast=card.querySelector('[data-toast]');
+    var timer=null;
+    function showToast(msg){
+      toast.textContent=msg;toast.classList.add('show');
+      clearTimeout(timer);
+      timer=setTimeout(function(){toast.classList.remove('show');},1600);
+    }
+
+    like.addEventListener('click',function(){
+      var num=like.querySelector('.like-num');
+      var count=parseInt(num.textContent,10);
+      var liked=like.classList.toggle('liked');
+      num.textContent=liked?count+1:count-1;
+      showToast(liked?'已点赞，感谢喜欢':'已取消点赞');
+    });
+    save.addEventListener('click',function(){
+      var on=save.classList.toggle('saved');
+      save.querySelector('.save-text').textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+    copy.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+'#gallery';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('图片链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('图片链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultTip=document.getElementById('resultTip');
+  var empty=document.getElementById('emptyState');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var kw=card.getAttribute('data-keywords')+' '+tag+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent;
+      var matchTag=(activeTag==='全部')||(tag===activeTag);
+      var matchQ=(q==='')||(kw.toLowerCase().indexOf(q)>-1);
+      if(matchTag&&matchQ){card.classList.remove('hide');visible++;}
+      else{card.classList.add('hide');}
+    });
+    resultTip.textContent=(q?('关键词「'+q+'」'):'当前')+(activeTag==='全部'?'':' 标签「'+activeTag+'」')+' 共匹配 '+visible+' 组精选美图。';
+    empty.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 方案按钮反馈 */
+  document.querySelectorAll('[data-plan]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var name=btn.getAttribute('data-plan');
+      btn.textContent='已选：'+name;
+      setTimeout(function(){btn.textContent='了解详情';},1800);
+    });
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('subscribeForm');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.textContent='订阅成功！每周精选将发送至 '+v;
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
